@@ -28,7 +28,7 @@
   },
   "homepage": "https://github.com/joemccann/covid-19-news-sentiment#readme",
   "dependencies": {
-    "@azure/ai-text-analytics": "^1.0.0-preview.3",
+    "@azure/ai-text-analytics": "^1.0.0",
     "@azure/cognitiveservices-textanalytics": "^4.0.0",
     "@azure/storage-blob": "^12.1.1",
     "cheerio": "^1.0.0-rc.3",
